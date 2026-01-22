@@ -1,0 +1,32 @@
+@page "/register"
+
+<h2>Register</h2>
+<RegistrationForm />
+
+
+<EditForm Model="@user" OnValidSubmit="HandleSubmit">
+    <DataAnnotationsValidator />
+
+    <InputText @bind-Value="user.Name" placeholder="Name" />
+    <InputText @bind-Value="user.Email" placeholder="Email" />
+
+    <button type="submit">Submit</button>
+</EditForm>
+
+@code {
+    User user = new();
+
+    void HandleSubmit()
+    {
+        Console.WriteLine("Registration successful");
+    }
+
+    class User
+    {
+        [Required]
+        public string Name { get; set; }
+
+        [Required, EmailAddress]
+        public string Email { get; set; }
+    }
+}

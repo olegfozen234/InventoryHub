@@ -1,0 +1,21 @@
+<div class="event-card">
+    <h3>@Title</h3>
+    <p>@Description</p>
+    <p><strong>Date:</strong> @Date</p>
+
+    <input placeholder="Edit title"
+           @bind="Title" />
+
+    <button @onclick="Register">Register</button>
+</div>
+
+@code {
+    [Parameter] public string Title { get; set; }
+    [Parameter] public string Description { get; set; }
+    [Parameter] public string Date { get; set; }
+
+    void Register()
+    {
+        Console.WriteLine($"Registered for {Title}");
+    }
+}

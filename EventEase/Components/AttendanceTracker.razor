@@ -1,0 +1,13 @@
+<h3>Attendance</h3>
+<p>Attendees: @count</p>
+
+<button @onclick="Increment">Add Attendee</button>
+
+@code {
+    int count = 0;
+
+    void Increment()
+    {
+        count++;
+    }
+}
