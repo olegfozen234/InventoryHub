@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InventoryHub</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        input, button { padding: 8px; margin: 5px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    </style>
+</head>
+<body>
+    <h1>InventoryHub</h1>
+
+    <h3>Add New Item</h3>
+    <input type="text" id="name" placeholder="Item Name">
+    <input type="number" id="quantity" placeholder="Quantity">
+    <button onclick="addItem()">Add</button>
+
+    <h3>Inventory</h3>
+    <table>
+        <thead>
+            <tr><th>ID</th><th>Name</th><th>Quantity</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="inventory-table"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
